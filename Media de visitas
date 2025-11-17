@@ -1,0 +1,13 @@
+visitas_dia1 = 430
+visitas_dia2 = 515
+visitas_dia3 = 390
+
+# TODO: calcula la suma total y la media
+visitas_totales = visitas_dia1 + visitas_dia2 + visitas_dia3
+media_visitas = visitas_totales / 3
+
+print("Visitas totales:", visitas_totales)
+print("Media de visitas:", media_visitas)
+
+Visitas totales: 1335
+Media de visitas: 445.0
