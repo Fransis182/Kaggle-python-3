@@ -1,0 +1,36 @@
+visitas = 5400
+carritos = 620
+compras = 310
+ingresos = 15840.50 # ventas totales EUROS 
+
+# KPIs
+conversion_rate = compras / visitas 
+add_to_cart_rate = carritos / visitas
+average_order_value = ingresos / compras 
+
+# Print básico
+print("Conversion rate:", conversion_rate)
+print("Add to cart rate:", add_to_cart_rate)
+print("Average order value:", average_order_value)
+
+
+print("Conversion rate:", round(conversion_rate * 100, 2), "%")
+print("Add to cart rate:", round(add_to_cart_rate * 100, 2), "%")
+print("Average order value:", round(average_order_value, 2), "€")
+
+# Output esperado:
+# Conversion rate: 0.0574074074
+# Add to cart rate: 0.1148148148
+# Average order value: 51.09677419
+# Conversion rate: 5.74 %
+# Add to cart rate: 11.48 %
+# Average order value: 51.10 €
+
+
+
+
+
+
+
+
+
